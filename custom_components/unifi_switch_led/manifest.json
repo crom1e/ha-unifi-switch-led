@@ -1,0 +1,11 @@
+{
+  "domain": "unifi_switch_led",
+  "name": "UniFi Switch LED (SSH)",
+  "codeowners": ["@YOUR_GITHUB_USERNAME"],
+  "config_flow": true,
+  "documentation": "https://github.com/YOUR_GITHUB_USERNAME/unifi-ssh",
+  "issue_tracker": "https://github.com/YOUR_GITHUB_USERNAME/unifi-ssh/issues",
+  "iot_class": "local_polling",
+  "requirements": ["asyncssh==2.24.0"],
+  "version": "0.1.0"
+}

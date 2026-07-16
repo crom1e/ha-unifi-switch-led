@@ -1,0 +1,93 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to your UniFi switches",
+        "description": "Enter the SSH username and private key used to log into your switches. These credentials are shared by every switch added in this integration.",
+        "data": {
+          "username": "Username",
+          "private_key": "Private key",
+          "passphrase": "Private key passphrase",
+          "port": "Port"
+        }
+      },
+      "add_device": {
+        "title": "Add a switch",
+        "description": "Enter a name and the IP address or hostname of a UniFi switch. It will be reached over SSH using the credentials already provided.",
+        "data": {
+          "name": "Name",
+          "host": "Host"
+        }
+      },
+      "add_device_menu": {
+        "menu_options": {
+          "add_device": "Add another switch",
+          "finish": "Done"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reconnect to your UniFi switches",
+        "description": "The stored SSH credentials no longer work. Enter updated values.",
+        "data": {
+          "username": "Username",
+          "private_key": "Private key",
+          "passphrase": "Private key passphrase",
+          "port": "Port"
+        }
+      }
+    },
+    "error": {
+      "invalid_key": "That doesn't look like a valid private key",
+      "invalid_auth": "Unable to authenticate with that username and key",
+      "cannot_connect": "Unable to connect to that host",
+      "host_key_mismatch": "The host presented a different SSH host key than the one on file",
+      "already_configured": "A switch with that host is already added"
+    },
+    "abort": {
+      "no_devices": "At least one switch is required",
+      "reauth_successful": "Re-authentication was successful"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "menu_options": {
+          "add_device": "Add a switch",
+          "remove_device": "Remove a switch"
+        }
+      },
+      "add_device": {
+        "title": "Add a switch",
+        "data": {
+          "name": "Name",
+          "host": "Host"
+        }
+      },
+      "remove_device": {
+        "title": "Remove switches",
+        "data": {
+          "devices": "Switches to remove"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Unable to authenticate with that username and key",
+      "cannot_connect": "Unable to connect to that host",
+      "host_key_mismatch": "The host presented a different SSH host key than the one on file",
+      "already_configured": "A switch with that host is already added"
+    }
+  },
+  "entity": {
+    "switch": {
+      "led": {
+        "name": "LED"
+      }
+    }
+  },
+  "issues": {
+    "host_key_mismatch": {
+      "title": "SSH host key changed for {host}",
+      "description": "The SSH host key presented by {host} no longer matches the one recorded when it was added. This can happen if the switch was reset or reimaged, or if something else is now answering at that address. If the change is expected, remove and re-add the device."
+    }
+  }
+}
