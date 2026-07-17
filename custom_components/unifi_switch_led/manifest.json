@@ -3,8 +3,8 @@
   "name": "UniFi Switch LED (SSH)",
   "codeowners": ["@crom1e"],
   "config_flow": true,
-  "documentation": "https://github.com/crom1e/unifi-ssh",
-  "issue_tracker": "https://github.com/crom1e/unifi-ssh/issues",
+  "documentation": "https://github.com/crom1e/ha-unifi-switch-led",
+  "issue_tracker": "https://github.com/crom1e/ha-unifi-switch-led/issues",
   "iot_class": "local_polling",
   "requirements": ["asyncssh==2.24.0"],
   "version": "0.1.0"
